@@ -1,0 +1,13 @@
+# Ignore raw FASTQ files
+data/*.fastq.gz
+
+# Ignore BAM files
+results/*.bam
+results/*.bam.bai
+
+# Ignore large VCF files
+results/*.vcf.gz
+results/*.vcf.gz.tbi
+
+# OS files
+*.DS_Store
